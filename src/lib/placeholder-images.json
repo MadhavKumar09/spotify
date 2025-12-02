@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "cosmic-drift",
+      "description": "Abstract cosmic art",
+      "imageUrl": "https://images.unsplash.com/photo-1611678126500-2cb5f1d351dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMGdhbGF4eXxlbnwwfHx8fDE3NjQ2ODUzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract galaxy"
+    },
+    {
+      "id": "city-lights",
+      "description": "A neon city at night",
+      "imageUrl": "https://images.unsplash.com/photo-1561344640-2453889cde5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZW9uJTIwY2l0eXxlbnwwfHx8fDE3NjQ2NTIyNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon city"
+    },
+    {
+      "id": "ocean-whisper",
+      "description": "Calm ocean waves",
+      "imageUrl": "https://images.unsplash.com/photo-1570077533412-664829f85aed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvY2VhbiUyMHdhdmVzfGVufDB8fHx8MTc2NDY4NTMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ocean waves"
+    },
+    {
+      "id": "forest-awakening",
+      "description": "Sunlight through a forest canopy",
+      "imageUrl": "https://images.unsplash.com/photo-1511497584788-876760111969?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb3Jlc3QlMjBzdW58ZW58MHx8fHwxNzY0Njg1MzI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "forest sun"
+    },
+    {
+      "id": "solar-flare",
+      "description": "An abstract representation of a solar flare",
+      "imageUrl": "https://images.unsplash.com/photo-1562156746-7aa6ffd070eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMHN1bnxlbnwwfHx8fDE3NjQ2ODUzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract sun"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQ2NzYxNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
